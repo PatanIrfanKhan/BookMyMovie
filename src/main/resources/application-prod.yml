@@ -58,5 +58,12 @@ management:
     export:
       prometheus:
         enabled: true
+razorpay:
+  api:
+    key: ${RAZORPAY_KEY_ID}
+    secret: ${RAZORPAY_KEY_SECRET}
+
+bookmymovie:
+  ticket-price-paise: ${BOOKMYMOVIE_TICKET_PRICE_PAISE:20000}
 
 

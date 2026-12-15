@@ -58,7 +58,7 @@ public class SpringSecurity {
     SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception
     {
       return http.authorizeHttpRequests(auth->auth.requestMatchers("/location/**","/Movie/**","/Theatre/**").hasAnyRole("ADMIN")
-                      .requestMatchers("/user/**","/BookTickets/**").hasAnyRole("ADMIN","USER")
+                      .requestMatchers("/user/**","/BookTickets/**","/api/razorpay/**").hasAnyRole("ADMIN","USER")
                       .anyRequest().permitAll())
 //              .httpBasic(Customizer.withDefaults()) ---> Basic Authentication
               .addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class)//---->JWT Authentication
