@@ -143,10 +143,11 @@
 		</dependency>
 
 		<!-- Razorpay -->
+		<!-- Source: https://mvnrepository.com/artifact/com.razorpay/razorpay-java -->
 		<dependency>
 			<groupId>com.razorpay</groupId>
 			<artifactId>razorpay-java</artifactId>
-			<version>1.4.4</version>
+			<version>1.4.10</version>
 		</dependency>
 
 		<!-- Lombok -->
