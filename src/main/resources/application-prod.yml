@@ -67,3 +67,8 @@ bookmymovie:
   ticket-price-paise: ${BOOKMYMOVIE_TICKET_PRICE_PAISE:20000}
 
 
+
+google:
+  oauth:
+    redirect-uri: ${GOOGLE_REDIRECT_URI:http://localhost:8080/BookMyMovie/GoogleAuth/callback}
+    frontend-origin: ${GOOGLE_FRONTEND_ORIGIN:http://127.0.0.1:5500}
